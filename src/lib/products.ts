@@ -15,10 +15,10 @@ type ProductWithRelations = Product & {
   images: ProductImage[];
 };
 
-const PUBLIC_CACHE = {
+const PUBLIC_CACHE: { tags: string[]; revalidate: number } = {
   tags: [PRODUCT_CACHE_TAG],
   revalidate: 3600,
-} as const;
+};
 
 function mapProduct(product: ProductWithRelations): PortfolioItem {
   const sortedImages = [...product.images].sort(
