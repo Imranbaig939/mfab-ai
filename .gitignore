@@ -68,3 +68,8 @@ REACT_19_SVG_ISSUE_EXPLANATION.md
 THEME_REVIEW_REPORT.md
 WION_THEME_CUSTOMIZATION_GUIDE.md
 documentation/
+
+.vercel
+.env
+.env.local
+.env.*.local
