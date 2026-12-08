@@ -1,0 +1,17 @@
+@font-face {
+  font-family: 'SatoshiRegular';
+  src: url('../fonts/SatoshiRegular.woff2') format('woff2');
+  font-display: block;
+}
+
+@font-face {
+  font-family: 'SatoshiMedium';
+  src: url('../fonts/SatoshiMedium.woff2') format('woff2');
+  font-display: block;
+}
+
+@font-face {
+  font-family: 'SatoshiBold';
+  src: url('../fonts/SatoshiBold.woff2') format('woff2');
+  font-display: block;
+}

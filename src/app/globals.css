@@ -1,0 +1,748 @@
+
+
+.home-2-brand-slider .slick-slide {
+  margin: 0 15px !important;
+  
+}
+
+/* MFAB Logo Size Adjustment */
+.header-logo a img,
+.wionfooter-logo a img,
+.wionsidebar-header-icon a img,
+.mobile-logo a img {
+  width: auto !important;
+  height: 36px !important;
+  max-width: 236px !important;
+  max-height: 36px !important;
+  background: transparent !important;
+  background-color: transparent !important;
+  object-fit: contain;
+  display: block;
+  margin-top: 0 !important;
+  vertical-align: middle;
+}
+
+/* Adjust containers to not reserve extra space */
+.header-logo a,
+.wionfooter-logo a,
+.wionsidebar-header-icon a,
+.mobile-logo a {
+  display: inline-flex;
+  align-items: center;
+  line-height: 0;
+}
+
+.header-logo,
+.wionfooter-logo,
+.wionsidebar-header-icon {
+  width: auto !important;
+  display: flex !important;
+  align-items: center !important;
+  height: 100%;
+}
+
+/* Mobile logo - center aligned */
+.mobile-logo a img {
+  margin: 0 auto;
+  display: block;
+}
+
+/* Remove any background from logo container */
+.header-logo,
+.wionfooter-logo,
+.wionsidebar-header-icon,
+.mobile-logo {
+  background: transparent !important;
+  background-color: transparent !important;
+}
+
+/* Ensure logo links have transparent background */
+.header-logo a,
+.wionfooter-logo a,
+.wionsidebar-header-icon a,
+.mobile-logo a {
+  background: transparent !important;
+  background-color: transparent !important;
+}
+
+/* Compact type + spacing so the hero fits on one screen */
+h1,
+.h1 {
+  font-size: 64px;
+  line-height: 1.08;
+  letter-spacing: -1px;
+}
+@media (max-width: 1399px) {
+  h1,
+  .h1 {
+    font-size: 52px;
+  }
+}
+@media (max-width: 991px) {
+  h1,
+  .h1 {
+    font-size: 40px;
+  }
+}
+@media (max-width: 767px) {
+  h1,
+  .h1 {
+    font-size: 32px;
+  }
+}
+@media (max-width: 575px) {
+  h1,
+  .h1 {
+    font-size: 28px;
+  }
+}
+
+h2,
+.h2 {
+  font-size: 44px;
+  line-height: 1.12;
+  letter-spacing: -0.5px;
+}
+@media (max-width: 1199px) {
+  h2,
+  .h2 {
+    font-size: 36px;
+  }
+}
+@media (max-width: 991px) {
+  h2,
+  .h2 {
+    font-size: 32px;
+  }
+}
+@media (max-width: 767px) {
+  h2,
+  .h2 {
+    font-size: 28px;
+  }
+}
+@media (max-width: 575px) {
+  h2,
+  .h2 {
+    font-size: 24px;
+  }
+}
+
+h3,
+.h3 {
+  font-size: 24px;
+  line-height: 1.35;
+}
+@media (max-width: 1399px) {
+  h3,
+  .h3 {
+    font-size: 22px;
+  }
+}
+@media (max-width: 575px) {
+  h3,
+  .h3 {
+    font-size: 20px;
+  }
+}
+
+.wionhero-content {
+  padding: 40px 0 0;
+}
+@media (max-width: 1199px) {
+  .wionhero-content {
+    padding: 32px 0 0;
+  }
+}
+@media (max-width: 767px) {
+  .wionhero-content {
+    padding: 24px 0 0;
+  }
+}
+
+.wionhero-content h1 {
+  margin: 0;
+}
+
+.wionhero-thumb {
+  padding: 36px 0 28px;
+}
+@media (max-width: 1399px) {
+  .wionhero-thumb {
+    padding: 28px 0 20px;
+  }
+}
+@media (max-width: 767px) {
+  .wionhero-thumb {
+    padding: 20px 0 16px;
+  }
+}
+
+.wionsub-title {
+  margin-bottom: 12px;
+}
+
+.wionsection-padding,
+.wionsection-padding2 {
+  padding: 72px 0;
+}
+@media (max-width: 991px) {
+  .wionsection-padding,
+  .wionsection-padding2 {
+    padding: 48px 0;
+  }
+}
+@media (max-width: 767px) {
+  .wionsection-padding,
+  .wionsection-padding2 {
+    padding: 36px 0;
+  }
+}
+
+.wionsection-title {
+  padding-bottom: 36px;
+}
+@media (max-width: 991px) {
+  .wionsection-title {
+    padding-bottom: 24px;
+  }
+}
+
+.wioncounter-wraper {
+  padding-bottom: 56px;
+  gap: 40px;
+}
+@media (max-width: 991px) {
+  .wioncounter-wraper {
+    padding-bottom: 40px;
+  }
+}
+
+.wioncounter-data p {
+  font-size: 16px;
+  line-height: 1.35;
+}
+
+.wionabout-content-data .mt-50 {
+  margin-top: 24px !important;
+}
+
+.wiont-author-thumb img {
+  width: 72px;
+  height: 72px;
+  object-fit: cover;
+  object-position: top center;
+  border-radius: 50%;
+}
+
+/* Equal-height cards; gutters via slide padding so margins are not clipped */
+.wiont-section .slick-list {
+  display: flex;
+  overflow: hidden;
+}
+.wiont-section .slick-track {
+  display: flex !important;
+  align-items: stretch;
+}
+.wiont-section .slick-slide {
+  float: none !important;
+  height: auto !important;
+  display: flex !important;
+  padding: 0 15px;
+  box-sizing: border-box;
+}
+.wiont-section .slick-slide > div {
+  display: flex;
+  flex: 1 1 auto;
+  width: 100%;
+  height: 100%;
+  min-height: 100%;
+}
+.wiont-section .element-item {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  min-height: 100%;
+}
+.wiont-section .wiont-wrap {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  min-height: 100%;
+  margin: 0;
+  box-sizing: border-box;
+}
+.wiont-section .wiont-content {
+  flex: 1 1 auto;
+}
+.wiont-section .wiont-author-wrap {
+  margin-top: auto;
+  padding-top: 32px;
+}
+@media (max-width: 767px) {
+  .wiont-section .wiont-author-wrap {
+    padding-top: 24px;
+  }
+}
+
+/* Keep the desktop page frame; use the full viewport on tablet/phone */
+html {
+  overflow-x: hidden;
+  -webkit-text-size-adjust: 100%;
+}
+
+img,
+video,
+iframe {
+  max-width: 100%;
+}
+
+/* Product screenshots must scale into their placeholders, not overflow them */
+.product-media {
+  --product-max-height: 640px;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  max-height: min(70vh, var(--product-max-height));
+}
+
+.product-media--card {
+  --product-max-height: none;
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  max-height: none;
+  overflow: hidden;
+  border-radius: 10px;
+  background-color: rgba(29, 29, 27, 0.04);
+}
+
+.product-media.product-media--card img {
+  position: absolute;
+  inset: 0;
+  width: 100% !important;
+  height: 100% !important;
+  max-width: none !important;
+  max-height: none !important;
+  object-fit: cover !important;
+  object-position: center center;
+}
+
+.wionp-wraper {
+  align-items: stretch;
+}
+
+.wionp-wraper > .wionp-wrap {
+  margin-bottom: 0;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.wionp-wraper > .wionp-wrap .wionp-thumb {
+  margin-bottom: 24px;
+}
+
+.wionp-thumb > a {
+  display: block;
+  position: relative;
+}
+
+.wionp-meta ul {
+  display: flex;
+  align-items: baseline;
+  width: 100%;
+  min-width: 0;
+}
+
+.wionp-meta ul li:first-child {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.wionp-meta ul li:first-child a {
+  display: block;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.wionp-meta ul li:last-child {
+  flex: 0 0 auto;
+}
+
+.wionp-title {
+  min-width: 0;
+  flex: 1;
+}
+
+.wionp-title h3 {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.wionp-btn-icon {
+  flex-shrink: 0;
+}
+
+.product-media:not(.product-media--card) img {
+  width: auto !important;
+  height: auto !important;
+  max-width: 100% !important;
+  max-height: min(70vh, var(--product-max-height)) !important;
+  object-fit: contain !important;
+  object-position: center top;
+  display: block;
+}
+
+.wionhero-thumb img {
+  max-width: 100%;
+  height: auto;
+}
+
+.wionp-d-thumb,
+.wionp-single-thumb,
+.wionp-thumb {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  overflow: hidden;
+  text-align: center;
+}
+
+.slick-wrapper {
+  overflow: hidden;
+  max-width: 100%;
+}
+
+@media (max-width: 1199px) {
+  body {
+    margin: 0;
+  }
+}
+
+@media (max-width: 991px) {
+  .site-header .wionmenu-toggle {
+    width: 44px;
+    height: 44px;
+    margin-left: 8px;
+  }
+
+  .wionhero-thumb img,
+  .hero-thumb img,
+  .hero-thumb1 img,
+  .hero-thumb3 img {
+    width: 100%;
+    height: auto;
+  }
+
+  .wionmenu-wrapper .wionmenu-area {
+    max-width: min(310px, 100%);
+    overflow-x: hidden;
+    box-sizing: border-box;
+  }
+
+  .wionmenu-mobile-top {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .wionmobile-menu {
+    overflow-y: auto;
+  }
+
+  .wionmobile-menu::-webkit-scrollbar-track {
+    background-color: transparent;
+  }
+}
+
+@media (max-width: 767px) {
+  .wiont-section .slick-slide {
+    padding: 0 10px;
+  }
+
+  .wionteam-content {
+    padding: 20px;
+  }
+
+  .wionfooter-bottom-wrap {
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+
+  .wionsub-title p {
+    white-space: normal;
+  }
+}
+
+@media (max-width: 575px) {
+  input,
+  select,
+  textarea {
+    font-size: 16px;
+  }
+}
+
+/* Portfolio product media: keep full mockups visible (no cover crop) */
+.mfab-product-media,
+.wionp-thumb img.mfab-product-media,
+.wionp-d-thumb img.mfab-product-media,
+.wionp-single-thumb img.mfab-product-media {
+  width: 100% !important;
+  height: auto !important;
+  max-width: 100%;
+  object-fit: contain !important;
+  object-position: center top;
+}
+
+.wionp-thumb {
+  background: transparent;
+  overflow: hidden;
+}
+
+.wionp-d-thumb,
+.wionp-single-thumb {
+  text-align: center;
+}
+
+.wionp-d-thumb img.mfab-product-media,
+.wionp-single-thumb img.mfab-product-media {
+  margin-inline: auto;
+}
+
+/* About banner: text left, product media right — no overlap */
+.mfab-about-banner .mfab-about-banner__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  gap: 40px 48px;
+  align-items: center;
+}
+
+.mfab-about-banner .mfab-about-banner__text .wionabout-content3 {
+  padding-top: 0;
+  gap: 10px;
+  overflow: visible;
+}
+
+/* Descenders (g, y, p) were clipped by tight line-height + background-clip */
+.mfab-about-banner .mfab-about-banner__text .wiontitle,
+.mfab-about-banner .mfab-about-banner__text .WION_text_invert_2 > div,
+.mfab-about-banner .mfab-about-banner__text .line {
+  display: block;
+  width: 100%;
+  font-size: clamp(28px, 4.2vw, 64px);
+  line-height: 1.28;
+  gap: 0;
+  overflow: visible !important;
+  padding-bottom: 0.18em;
+  margin-bottom: -0.08em;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+
+.mfab-about-banner .mfab-about-banner__media {
+  display: grid;
+  grid-template-rows: auto 1fr;
+  gap: 16px;
+  min-width: 0;
+  width: 100%;
+}
+
+.mfab-about-banner .mfab-about-banner__dashboard {
+  border-radius: 12px;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.04);
+  aspect-ratio: 16 / 9;
+}
+
+.mfab-about-banner .mfab-about-banner__dashboard img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+}
+
+.mfab-about-banner .mfab-about-banner__phones {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  align-items: stretch;
+}
+
+.mfab-about-banner .mfab-about-banner__phone {
+  margin: 0;
+  border-radius: 12px;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.04);
+  aspect-ratio: 9 / 16;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.mfab-about-banner .mfab-about-banner__phone img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center center;
+}
+
+@media (max-width: 991px) {
+  .mfab-about-banner .mfab-about-banner__grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .mfab-about-banner .mfab-about-banner__dashboard {
+    aspect-ratio: 16 / 9;
+    max-height: none;
+  }
+
+  .mfab-about-banner .mfab-about-banner__phone {
+    aspect-ratio: 9 / 16;
+    max-height: 360px;
+    margin-inline: auto;
+    width: 100%;
+  }
+}
+
+@media (max-width: 575px) {
+  .mfab-about-banner .mfab-about-banner__phones {
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+
+  .mfab-about-banner .mfab-about-banner__phone {
+    max-height: 280px;
+  }
+}
+
+/* What we ship — stable heading/list spacing (no load scramble/overlap) */
+.mfab-ship-section {
+  overflow: visible;
+}
+
+.mfab-ship-section .mfab-ship-heading {
+  position: relative;
+  z-index: 2;
+  padding-top: 0;
+  padding-bottom: 40px !important;
+  margin-bottom: 16px;
+}
+
+.mfab-ship-section .mfab-ship-heading .wionsub-title {
+  margin-bottom: 12px;
+}
+
+.mfab-ship-section .mfab-ship-heading h2 {
+  margin: 0;
+  padding: 0;
+  line-height: 1.2;
+  overflow: visible;
+}
+
+/* Keep the fade-up motion, but shorten travel so it never covers the row below */
+.mfab-ship-section .mfab-ship-heading [data-aos="fade-up"] {
+  transform: translate3d(0, 24px, 0);
+}
+
+.mfab-ship-section .mfab-ship-heading [data-aos="fade-up"].aos-animate {
+  transform: translate3d(0, 0, 0);
+}
+
+.mfab-ship-section .mfab-ship-list {
+  position: relative;
+  z-index: 1;
+  margin-top: 8px;
+  clear: both;
+}
+
+.mfab-ship-section .mfab-ship-header {
+  width: 100%;
+  background: transparent;
+  border: 0;
+  padding-left: 0;
+  padding-right: 0;
+  text-align: left;
+  cursor: pointer;
+}
+
+.mfab-ship-section .wionfaq-item {
+  margin-bottom: 20px;
+  padding-bottom: 20px;
+}
+
+.mfab-ship-section .wionfaq-item:first-child {
+  margin-top: 0;
+  padding-top: 0;
+}
+
+.mfab-ship-section .wionfaq-body {
+  display: none;
+  overflow: hidden;
+}
+
+.mfab-ship-section .wionfaq-item.open .wionfaq-body {
+  display: block;
+  padding-top: 8px;
+}
+
+.mfab-ship-section .mfab-ship-icon {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.mfab-ship-section .mfab-ship-icon img {
+  display: block;
+  width: 72px;
+  height: 72px;
+  object-fit: contain;
+}
+
+/* Core values animates in faster / shorter travel than mission images below */
+.mfab-core-values [data-aos="fade-up"] {
+  transform: translate3d(0, 28px, 0);
+}
+
+.mfab-core-values [data-aos="fade-up"].aos-animate {
+  transform: translate3d(0, 0, 0);
+}
+.mfab-blog-featured {
+  background: #0b1f1c;
+  aspect-ratio: 1280 / 728;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.mfab-blog-featured a:first-child {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.mfab-blog-featured img,
+.mfab-blog-featured .mfab-blog-featured__img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: contain !important;
+  object-position: center center !important;
+  border-radius: 10px;
+}
+
+.wionblog-wrap:hover .mfab-blog-featured img,
+.wionblog-wrap:hover .mfab-blog-featured .mfab-blog-featured__img {
+  transform: scale(1.02);
+}
