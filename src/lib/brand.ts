@@ -1,5 +1,5 @@
 /** Absolute path to the MFAB logo in /public */
-export const MFAB_LOGO_SRC = "/assets/images/logo/LogoMFAB_3.svg";
+export const MFAB_LOGO_SRC = "/assets/images/logo/LogoMFAB.png";
 
 export const ARROW_RIGHT_SRC = "/assets/images/svg/arrow-right.png";
 
